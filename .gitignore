@@ -1,0 +1,22 @@
+# Compilació
+bin/
+obj/
+/packages/
+
+# Rider / Visual Studio / VS Code
+.idea/
+riderModule.iml
+/_ReSharper.Caches/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Base de dades SQLite: es crea sola en arrencar (EnsureCreated + seed)
+*.db
+*.db-shm
+*.db-wal
+
+# Sistema
+.DS_Store
+Thumbs.db
